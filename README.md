@@ -62,7 +62,11 @@ Instead of overwhelming learners with countless links, it emphasizes:
 
 ## Preview
 
-*(Add a screenshot of your interface here to provide a quick visual reference.)*
+<img width="1919" height="1092" alt="Screenshot 2026-04-19 204701" src="https://github.com/user-attachments/assets/6dd49057-2825-4ef7-b1b9-6f0ebb89c39a" />
+
+<img width="1919" height="1087" alt="Screenshot 2026-04-19 204956" src="https://github.com/user-attachments/assets/525835cb-f873-4b3f-8629-34827656ffbe" />
+
+<img width="1919" height="1089" alt="Screenshot 2026-04-19 204751" src="https://github.com/user-attachments/assets/38fcedb6-31b9-4993-b828-66d72a5dc9d9" />
 
 ---
 
