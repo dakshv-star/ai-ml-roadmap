@@ -105,6 +105,14 @@ If you find this project useful, consider:
 
 ---
 
+## Notice
+
+This project is an independent, self-created roadmap for learning AI/ML.
+It is not affiliated with, endorsed by, or associated with any institution or organization.
+All resources are publicly available and credited to their respective owners.
+
+---
+
 ## Author
 
 Daksh Verma
